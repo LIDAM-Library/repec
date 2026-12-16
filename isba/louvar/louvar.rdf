@@ -11009,3 +11009,76 @@ Creation-Date: 2026-02-05
 DOI: https://doi.org/10.1287/opre.2024.1102
 Handle: RePEc:aiz:louvar:2026035
 
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Abi Jaber, Eduardo
+Author-Email: eduardo.abi-jaber@polytechnique.edu
+Author-Name: Hainaut, Donatien
+Author-Email: donatien.hainaut@uclouvain.be
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Author-Name: Motte, Edouard
+Author-Email: edouard.motte@uclouvain.be
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Title: The Volterra Stein-Stein model with stochastic interest rates
+Abstract: We introduce the Volterra Stein–Stein model with stochastic interest rates, where both volatility and interest rates are driven by correlated Gaussian Volterra processes. This framework unifies various well-known Markovian and non-Markovian models while preserving analytical tractability for pricing and hedging financial derivatives. We derive explicit formulas for pricing zero-coupon bond and interest rate cap or floor, along with a semi-explicit expression for the characteristic function of the log-forward index using Fredholm resolvents and determinants. This allows for fast and efficient derivative pricing and calibration via Fourier methods. We calibrate our model to market data and observe that our framework is flexible enough to capture key empirical features, such as the humped-shaped term structure of ATM implied volatilities for cap options and the concave ATM implied volatility skew term structure (in log–log scale) of the S&P 500 options. Finally, we establish connections between our characteristic function formula and expressions that depend on infinite-dimensional Riccati equations, thereby making the link with conventional linear-quadratic models.
+Keywords: Gaussian Volterra processes ; volatility ; interest rate ; memory ; Fredholm resolvents and determinants ; Fourier pricing ; Riccati equations
+Note: In: Quantitative Finance, 2026
+Length: 31
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026036
+Creation-Date: 2026-10-09
+DOI: https://doi.org/10.1080/14697688.2026.2748469
+Handle: RePEc:aiz:louvar:2026036
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Brau, Amélie
+Author-Name: Cloes, Marc
+Author-Name: Bailly, Gabriel
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Author-Name: Jidovtseff, Boris
+Author-Name: Mouton, Alexandre
+Author-Name: , e.a.
+Title: Secular trends in physical fitness between 2004 and 2022 in Belgian children aged 10-12 years: findings from a long-term school-based surveillance program
+Abstract: Background : Physical fitness (PF) is a key indicator of current and future health in childhood and adolescence. Monitoring long-term PF trends may help identify population changes relevant to public health. In the Province of Luxembourg, Belgium, a large-scale annual campaign has assessed PF among children aged 10–12 years for over three decades. This study analyzed secular trends in PF between 2004 and 2022 by grade and gender.
+Methods : This retrospective study included 70,946 PF assessments collected annually from children in Grades 5 and 6 (49.5% girls) participating in the assessment campaign. Tests were administered by trained external assessors using eight standardized field tests assessing cardiorespiratory endurance, abdominal endurance, speed, flexibility, and upper- and lower-limb explosive strength. Secular trends and group differences by gender and grade were analyzed using multiple linear regression models incorporating grade, gender, test year, and their two- and three-way interactions.
+Results : Boys scored significantly higher than girls in all tests except flexibility, where girls scored higher (all p < 0.001). Performance improved from Grade 5 to Grade 6 in all tests (all p < 0.001), except flexibility, which showed a small increase among girls that reversed among boys. Cardiorespiratory endurance declined significantly between 2004 and 2022, with the decline more than twice as large among boys as girls. Speed (+ 7.2% slower 20-m sprint, + 3.6% slower 4 × 5-m shuttle run) and lower-limb explosive strength (− 7.2 cm standing long jump test) declined significantly (all p < 0.01). Flexibility declined significantly among boys but remained stable among girls. Abdominal endurance declined until 2014 but improved after 2015 following protocol changes. Vertical jump performance increased slightly overall, driven mainly by girls with negligible change among boys. Upper-limb explosive strength declined among boys after 2015, coinciding with reduced medicine ball weight, with no significant change among girls.
+Conclusions : Between 2004 and 2022, PF among Belgian children aged 10–12 showed a general decline, with several trends differing by gender, particularly for cardiorespiratory endurance and flexibility. These findings support the need for targeted school- and public health-based interventions promoting physical activity and healthy lifestyles. Assessments should be maintained and extended to include behavioral, environmental, and socioeconomic determinants.
+Keywords: Physical fitness ; Children ; Secular trends ; Physical activity ; Belgium
+Note: In: Archives of Public Health, 2026
+Length: 20
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026037
+Creation-Date: 2026-11-16
+DOI: https://doi.org/10.1186/s13690-026-02134-4
+Handle: RePEc:aiz:louvar:2026037
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Moury, J.
+Author-Name: Vandevelde, V.
+Author-Name: Soetewey, Antoine
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Author-Name: Michaux, I.
+Author-Name: Bulpa, P.
+Author-Name: Thys, F.
+Title: Comparaison des prises en charge d’urgences préhospitalières entre équipes paramédicalisées et médicalisées
+Abstract: En Belgique, l’aide médicale urgente (AMU) coordonne les services mobiles d’urgence et de réanimation (SMUR) et les équipes paramédicales d’intervention (PIT). Face à l’augmentation des sollicitations, les PIT pourraient soulager les SMUR, mais les données comparatives restent limitées. Cette étude rétrospective a comparé les prises en charge préhospitalières en analysant 2.325 interventions (PIT = 1.377, SMUR = 948) concernant les arrêts cardio-respiratoires, traumatismes, convulsions, douleurs thoraciques et pathologies respiratoires aiguës. Les caractéristiques des patients, les délais d’intervention et les modalités de prise en charge ont été analysés. La prise en charge des arrêts cardio-respiratoires et des convulsions était comparable. Pour les traumatismes, les populations et thérapeutiques différaient. Dans les douleurs thoraciques, le SMUR réalisait davantage d’électrocardiogrammes (ECG). Pour les pathologies respiratoires, le PIT utilisait différemment l’oxygénothérapie et davantage les aérosols alors que le SMUR intubait davantage. Les délais d’intervention ne différaient pas entre les groupes. Ces résultats suggèrent que le PIT est une ressource utile au sein de l’AMU. Des études prospectives restent nécessaires avant de conclure à une équivalence au SMUR.
+Keywords: Aide médicale urgente ; SMUR ; Équipe paramédicalisée (PIT) ; Urgences préhospitalières
+Note: In: Revue Médicale de Liège, 2026, vol. 81(11), p. 663-670
+Length: 8
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026038
+Creation-Date: 2026-11-26
+Handle: RePEc:aiz:louvar:2026038
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Soetewey, Antoine
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Title: Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression
+Abstract: Statistics 101, 201, and 202 are three open-source interactive web applications built with R (R Core Team, 2025) and Shiny (Chang et al., 2025) to support the teaching of introductory statistics and probability. The apps are intended to help students carry out common statistical computations (computing probabilities from standard probability distributions, constructing confidence intervals, conducting hypothesis tests, and fitting simple linear regression models) without requiring prior knowledge of R or any other programming language. Each app provides numerical results, plots rendered with ggplot2 (Wickham, 2009), and inline mathematical derivations typeset with MathJax (Cervone, 2012), so that computation and statistical reasoning appear side by side in a single interface. The suite was developed during the author's doctoral research and teaching assistantship at UCLouvain, and the author continues to use it as an invited lecturer at UCLouvain and UNamur in courses on probability, inferential statistics, and linear regression. The three apps are organised around a broad pedagogical progression: Statistics 101 introduces probability distributions and their properties; Statistics 201 addresses confidence intervals and hypothesis tests; and Statistics 202 covers the simple linear model. All three apps are freely accessible online and their source code is released under an MIT license.
+Note: In: Journal of Open Source Education, 2026, vol. 9(106), 372
+Length: 6
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026039
+Creation-Date: 2026-12-15
+DOI: https://doi.org/10.21105/jose.00372
+Handle: RePEc:aiz:louvar:2026039
+
