@@ -8205,8 +8205,8 @@ Author-Name: Barigou,  Karim
 Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
 Author-Name: Robben, Jens
 Author-Workplace-Name: University of Amsterdam
-Title: Climate–Driven Mortality Forecasting Using Deep Learning
-Abstract: Climate extremes have become important drivers of mortality, producing sudden spikes that traditional mortality models fail to predict. To address this gap, we propose a two-step modelling framework that combines a regional weekly Lee–Carter baseline model that captures long-term mortality trends and overall seasonal patterns, with two complementary deep learning architectures designed to model excess mortality driven by environmental conditions and climate shocks. The first, a CNN–LSTM, captures region-specific temporal responses through convolutional filters. The second, a GNN–LSTM, replaces convolutions with graph-based representations to model spatial mortality dependencies and the propagation of climate-related impacts across regions. Both architectures are further extended to a quantile LSTM framework that produces time-varying prediction intervals. We evaluate our models against both the Lee–Carter baseline and MortFCNet (Zheng et al., 2025). Using French regional data over 1990–2019, our models capture delayed and nonlinear associations between environmental extremes and excess mortality. Both proposed architectures outperform the Lee–Carter baseline and MortFCNet across all regions, each reducing test MSE by approximately 24% relative to the MortFCNet, with particularly large gains at the oldest ages where climate-driven mortality spikes are most severe. From a risk management perspective, the proposed framework provides a more realistic characterization of extreme climate-driven mortality risk, with time-varying prediction intervals that offer a more informed basis for the assessment of climate-related longevity exposure by insurers and pension funds.
+Title: Deep Learning for Mortality Forecasting with Climate Covariates
+Abstract: Climate extremes have become important drivers of mortality, producing sudden spikes that traditional mortality models fail to predict. To address this gap, we propose a two-step modelling framework that combines a regional weekly Lee–Carter baseline model that captures long-term mortality trends and overall seasonal patterns, with two complementary deep learning architectures designed to model excess mortality associated with environmental conditions and climate shocks. The first, a CNN–LSTM, captures region-specific temporal responses through convolutional filters. The second, a GNN–LSTM, replaces convolutions with graph-based representations to model spatial mortality dependencies by incorporating the climate conditions of neighboring regions. Both architectures are further extended to a quantile LSTM framework that produces time-varying prediction intervals. We evaluate our models against both the Lee–Carter baseline and MortFCNet (Zheng et al., 2025). Using French regional data over 1990–2019, our models capture delayed and nonlinear associations between environmental extremes and excess mortality. Both proposed architectures outperform the Lee–Carter baseline and MortFCNet across all regions, each reducing test MSE by approximately 23-24% relative to the baseline, with particularly large gains at the oldest ages where climate-associated mortality spikes are most severe. From a risk management perspective, the proposed framework provides a more realistic characterization of extreme climate-associated mortality risk, with time-varying prediction intervals that offer a more informed basis for the assessment of climate-related longevity exposure by insurers and pension funds.
 Keywords: Mortality forecasting ; climate extremes ; convolutional neural networks ; graph neural networks ; recurrent neural networks
 Length: 32
 Series: UCLouvain, LIDAM, ISBA
@@ -8438,4 +8438,82 @@ Series: UCLouvain, LIDAM, ISBA
 Number: 2026037
 Creation-Date: 2026-10-14
 Handle: RePEc:aiz:louvad:2026037
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Gasser, Kamal
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Author-Name: Segers, Johan
+Author-Email: johan.segers@uclouvain.be
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Author-Name: Ragone, Francesco
+Author-Workplace-Name: University of Leicester
+Title: Clustering extremal dependence structures via Wasserstein distances between angular measures
+Abstract: Grouping random vectors by their joint extremal behaviour is a recurring task in climate science, hydrology, and finance. Classical clustering is driven by typical observations, while existing extremal procedures either summarize dependence by a single coefficient or discretize the simplex in an ad hoc way. We propose a dissimilarity that compares complete angular measures by optimal transport: each angular measure is estimated above a high radial threshold, mapped from the simplex into a Euclidean space of Aitchison coordinates, and compared by the 1-Wasserstein distance. The methodology is fully nonparametric and requires no fitted model. The dissimilarities feed any distance-based clustering algorithm. Under intermediate-threshold asymptotics and mild moment and separation conditions, hierarchical clustering and partitioning around medoids based on them recovers the latent partition with probability tending to one. In simulations, the proposed approach matches established competitors when clusters differ mainly in the strength of extremal dependence and performs substantially better when equal-strength clusters differ in the shape of their angular measures, especially when asymmetry drives the separation. Applications to rain–snowmelt–runoff extremes in Swiss catchments and to extremal co-movement between international equity markets and the US market reveal hydrologically and economically interpretable groups.
+Keywords: Aitchison coordinate ; Angular measure ; Compound extreme ; Extreme value theory ; Optimal transport ; Wasserstein distance
+Length: 54
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026038
+Creation-Date: 2026-11-02
+Handle: RePEc:aiz:louvad:2026038
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Glaudot, G.
+Author-Name: Delbaere, Z.
+Author-Name: Ferenc, C.
+Author-Name: Behets, C.
+Author-Name: Pircalabelu, E.
+Author-Email: eugen.pircalabelu@uclouvain.be
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Author-Name: Jankovski, A.
+Title: From raw to scaled human spinal cord morphometry: An original system for identifying complex anatomical patterns
+Abstract: Understanding the segmental anatomy of the human spinal cord remains challenging due to its interindividual variability and the lack of standardized definition of a spinal cord segment. In this human cadaveric study, we dissected 40 spinal cords, identified and measured the length, thickness and width of each segment comprised between C2 to S5. This extensive dataset enabled us to characterize the distribution and variability of the measurements, as well as to conduct ratio and correlation analyses. By converting segment length measurements into an original coordinate system, and thickness and width values into scaled data relative to easily identified anatomical features, we showed that L4 and C6 can be considered relevant landmarks of the cadaveric SC. We also divided the sample into three subgroups according to the total SC length: a short group (n = 9), an intermediate group (n = 15), and a long group (n = 16). This distinction revealed unexpected morphological features regarding the transverse dimensions, showing that variations in total SC length did not result in proportional changes in average segment thickness or width. Overall, these new morphometric findings highlight the gross morphological complexity of a generally oversimplified structure and provide additional anatomical landmarks, improving our understanding of SC cadaveric anatomy.
+Length: 22
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026039
+Creation-Date: 2026-11-03
+Handle: RePEc:aiz:louvad:2026039
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Pircalabelu, Eugen
+Author-Email: eugen.pircalabelu@uclouvain.be
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Title: Directional false discovery rate control via distributed procedures for Gaussian graphical models
+Abstract: We propose a multiple testing procedure for conditional dependence in Gaussian graphical models based on a distributed estimator constructed using K local samples. In practice, due to privacy concerns, building test statistics using local data is challenging since one is not able to aggregate the K different datasets from several locations at one single location. In this paper, different test statistics are constructed using debiased and distributed estimators to address the problem in a multiple testing framework. It is shown that under conditions, the proposed procedure can control asymptotically at any pre-specified level the directional false discovery rate, a metric which focuses on the sign of the estimation. An asymptotic power equal to one is also attainable under conditions on the non-zero entries of the precision matrix. Different simulation scenarios and a real data example are used to investigate the performance of the proposed procedure in practice and to verify the theoretical results.
+Keywords: Multiple hypotheses testing ; directional false discovery rate ; Gaussian graphical models ; debiased estimator ; distributed estimator
+Length: 42
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026040
+Creation-Date: 2026-11-04
+Handle: RePEc:aiz:louvad:2026040
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Avenali, Alessandro
+Author-Name: Daraio, Cinzia
+Author-Name: Di Leo, Simone
+Author-Name: Simar, Léopold
+Author-Email: leopold.simar@uclouvain.be
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Title: From Resources to Rankings: Productivity Dynamics of Leading Universities under Non-Convex Technologies
+Abstract: This paper investigates how leading research universities transform resources into international ranking performance and how this relationship evolves over time. Using a balanced panel of 40 universities from 8 countries over 2015–2023, we provide the first application to university rankings of a non-convex Luenberger productivity framework based on conical Free Disposal Hull estimators. This approach enables statistically grounded productivity measurement and its decomposition into four components: efficiency change, technological change, scale-efficiency change, and scale-technological change. Results reveal substantial heterogeneity across institutions, countries, and time, showing that changes in ranking performance reflect markedly different combinations of efficiency, technological, and scale effects. Chinese and Australian universities show comparatively strong productivity improvements, while Japanese universities show consistent productivity declines, and the remaining national systems show within-country dispersion. The findings demonstrate the value of non-convex productivity analysis for benchmarking university performance and provide new insights into how resources and scale shape competitive positioning in global higher education.
+Keywords: University rankings ; Nonparametric production frontiers ; Luenberger productivity indices
+Length: 34
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026041
+Creation-Date: 2026-11-09
+Handle: RePEc:aiz:louvad:2026041
+
+Template-Type: ReDIF-Paper 1.0
+Author-Name: Servais, Arnaud
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Author-Name: Hainaut, Donatien
+Author-Email: donatien.hainaut@uclouvain.be
+Author-Workplace-Name: Université catholique de Louvain, LIDAM/ISBA, Belgium
+Title: Constrained Gaussian process regressions for European derivatives pricing with jumps
+Abstract: This article develops a Gaussian process method for pricing European derivatives when the underlyings, and the risk factors driving them, follow a multivariate jump-diffusion. A Gaussian process prior on the pricing function is conditioned on the Feynman–Kac partial integro-differential equation at a set of collocation points. The price is returned as a closed-form and differentiable function, allowing the Greeks to be obtained without simulation or finite differences. The jump terms are handled iteratively: the price is computed as the limit of a sequence of boundary value problems. Our main theoretical contribution is a convergence result for this iteration: using Weissinger's fixed-point theorem in the supremum norm, we show that it converges from any starting point, and provide a worst-case number of iterations for a given precision. The method is illustrated with derivatives of two underlyings under the Heston model with Kou double-exponential jumps, a five-dimensional problem, and benchmarked against Monte Carlo simulation.
+Keywords: Gaussian process ; Option pricing ; Feynman–Kac equation ; Partial integro-differential equation ; Jump processes
+Length: 50
+Series: UCLouvain, LIDAM, ISBA
+Number: 2026042
+Creation-Date: 2026-11-12
+Handle: RePEc:aiz:louvad:2026042
 
